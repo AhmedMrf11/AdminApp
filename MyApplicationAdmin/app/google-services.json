@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "443569049210",
+    "project_id": "ahmedapp-8fcbc",
+    "storage_bucket": "ahmedapp-8fcbc.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:443569049210:android:29cdfd452787c2e4ddf5c3",
+        "android_client_info": {
+          "package_name": "com.example.myapplication"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCg7fEpkJIfgqKdqn2yYoctM2Q0fs4Vbt0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
